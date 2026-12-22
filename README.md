@@ -12,6 +12,15 @@ Most of my current work is on my work account: **[@mariadb-RupeshBiswas](https:/
 - **Safe data access for AI assistants:** two published MCP servers connect them to BigQuery and Google Sheets, read-only
 - **AI in my daily work:** I plan, build, test and review with AI coding agents
 
+### My work in numbers
+
+<a href="https://github.com/mariadb-RupeshBiswas"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+  <img src="assets/stats-light.svg" width="100%" alt="Work account stats: contributions, merged pull requests, PyPI releases and downloads">
+</picture></a>
+
+From my work account and its three PyPI packages. Contributions include private work.
+
 ### Featured: local-stt
 
 <a href="https://github.com/mariadb-RupeshBiswas/local-stt"><img src="https://raw.githubusercontent.com/mariadb-RupeshBiswas/local-stt/main/docs/social-preview.png" width="100%" alt="local-stt: free, private, offline speech-to-text and meeting notes for macOS and Windows"></a>
