@@ -14,10 +14,10 @@ Most of my current work is on my work account: **[@mariadb-RupeshBiswas](https:/
 
 ### My work in numbers
 
-<a href="https://github.com/mariadb-RupeshBiswas"><picture>
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
   <img src="assets/stats-light.svg" width="100%" alt="Work account stats: contributions, merged pull requests, PyPI releases and downloads">
-</picture></a>
+</picture>
 
 From my work account and its three PyPI packages. Contributions include private work.
 
