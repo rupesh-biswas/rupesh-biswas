@@ -21,4 +21,4 @@ Most of my current work is on my work account: **[@mariadb-RupeshBiswas](https:/
 
 **Tools I use:** SQL · dbt · BigQuery · Python · TypeScript · Next.js · Rust · Docker
 
-[Connect on LinkedIn](https://www.linkedin.com/in/rupesh-biswas/)
+[Website](https://www.rupeshbiswas.com/) · [LinkedIn](https://www.linkedin.com/in/rupesh-biswas/)
